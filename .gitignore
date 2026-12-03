@@ -1,0 +1,16 @@
+# Dữ liệu (tải riêng, không đẩy lên repo)
+data/*.csv
+
+# Mô hình đã huấn luyện
+*.pt
+*.model
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
